@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big O Cheatsheet</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Big O Cheatsheet</h1>
+      <p>Interactive complexity comparisons with charts</p>
+      <div class="theme-toggle">
+        <button id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Complexity Chart -->
+    <section class="card">
+      <h2>Growth Rate Comparison</h2>
+      <p class="section-desc">How each complexity grows as <em>n</em> increases</p>
+      <div class="chart-container">
+        <canvas id="complexityChart"></canvas>
+      </div>
+      <div class="legend-toggles" id="legendToggles"></div>
+    </section>
+
+    <!-- Complexity Classes -->
+    <section class="card">
+      <h2>Complexity Classes</h2>
+      <div class="complexity-grid" id="complexityGrid"></div>
+    </section>
+
+    <!-- Data Structures Table -->
+    <section class="card">
+      <h2>Data Structures</h2>
+      <p class="section-desc">Average and worst-case time complexities</p>
+      <div class="search-bar">
+        <input type="text" id="dsSearch" placeholder="Search data structures..." />
+      </div>
+      <div class="table-wrap">
+        <table id="dsTable">
+          <thead>
+            <tr>
+              <th>Data Structure</th>
+              <th>Access</th>
+              <th>Search</th>
+              <th>Insert</th>
+              <th>Delete</th>
+              <th>Space</th>
+            </tr>
+          </thead>
+          <tbody id="dsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Sorting Algorithms Table -->
+    <section class="card">
+      <h2>Sorting Algorithms</h2>
+      <p class="section-desc">Time and space complexities for common sorting algorithms</p>
+      <div class="search-bar">
+        <input type="text" id="sortSearch" placeholder="Search sorting algorithms..." />
+      </div>
+      <div class="table-wrap">
+        <table id="sortTable">
+          <thead>
+            <tr>
+              <th>Algorithm</th>
+              <th>Best</th>
+              <th>Average</th>
+              <th>Worst</th>
+              <th>Space</th>
+              <th>Stable</th>
+            </tr>
+          </thead>
+          <tbody id="sortBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Rules of Thumb -->
+    <section class="card">
+      <h2>Rules of Thumb</h2>
+      <div class="rules-grid" id="rulesGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for quick reference · <a href="https://github.com/elesiaann/big-o-cheatsheet" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
